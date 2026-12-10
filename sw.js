@@ -1,4 +1,4 @@
-const CACHE = 'collect-v149';
+const CACHE = 'collect-v150';
 
 self.addEventListener('install', e => {
   self.skipWaiting();
